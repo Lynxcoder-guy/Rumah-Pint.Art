@@ -734,29 +734,61 @@ p{
 /* =============================
    Style untuk Hero section/Home
    ============================= */
-#hero{
-  background-image: url('pics/indo-family2.webp'); 
-  background-color: var(--ivory-mist); /* fallback color */
-  background-repeat: no-repeat;   /* gambar tidak diulang */
-  background-position: center;    /* posisi gambar di tengah */
-  background-size: cover;         /* gambar menyesuaikan ukuran div */
-  margin-top: 8rem; /* beri jarak dari nav-bar */
-  text-align: center;
-  padding: 60px 80px; /* ruang dalam */
-  border-radius: 10px;
-  color: var(--ivory-mist);
+
+#hero {
+  display: flex;
+  align-items: center;
+  min-height: clamp(26rem, 68vh, 40rem);
+  margin-top: 8rem;
+  padding: clamp(2rem, 7vw, 6rem);
+  border-radius: 1.25rem;
+  text-align: left;
+  color: var(--prussian-blue);
+  background-color: var(--ivory-mist);
+  background-image:
+    linear-gradient(
+      90deg,
+      var(--ivory-mist) 0%,
+      var(--ivory-mist) 42%,
+      rgba(255, 249, 231, 0.88) 52%,
+      rgba(255, 249, 231, 0.12) 76%,
+      rgba(255, 249, 231, 0) 100%
+    ),
+    url('pics/image1.webp');
+  background-repeat: no-repeat;
+  background-position: center, right center;
+  background-size: 100% 100%, 60% 100%;
 }
 
 #hero .hero-content {
-  text-align: center; /* pastikan semua teks di dalamnya rata tengah */
+  position: relative;
+  z-index: 1;
+  width: min(50%, 38rem);
+  text-align: left;
 }
 
 #hero .hero-content h1 {
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
   color: var(--prussian-blue);
-  border-bottom: 0.25rem solid #ff8a3d;
-  font-size: var(--font-h1-size);
-  width: fit-content;
-  margin: 0 auto; /* ini yang bikin h1 rata tengah */
+  font-family: var(--font-h1);
+  font-size: clamp(2.4rem, 4.5vw, 4rem);
+  line-height: 1.12;
+}
+
+#hero .hero-content p {
+  max-width: 38rem;
+  margin: 0;
+  color: var(--gunmetal-gray);
+  font-size: clamp(1.05rem, 1.5vw, var(--font-hero-subtitle-size));
+  line-height: 1.7;
+}
+
+#hero .highlight {
+  color: var(--harvest-orange);
+  background: none;
+  font-weight: 800;
 }
 
 /* ================================
@@ -774,6 +806,30 @@ p{
    Mobile responsive
    ================================ */
 @media (max-width: 768px) {
+  #hero {
+    min-height: 34rem;
+    padding: 2rem 1.25rem 14rem;
+    background-image:
+      linear-gradient(
+        180deg,
+        var(--ivory-mist) 0%,
+        var(--ivory-mist) 46%,
+        rgba(255, 249, 231, 0.72) 64%,
+        rgba(255, 249, 231, 0) 100%
+      ),
+      url('pics/image1.webp');
+    background-position: center, bottom center;
+    background-size: 100% 100%, 100% auto;
+  }
+
+  #hero .hero-content {
+    width: 100%;
+  }
+
+  #hero .hero-content h1 {
+    font-size: clamp(2.2rem, 9vw, 3rem);
+  }
+
   .about-us-content {
     flex-direction: column;
     padding: 1rem;
