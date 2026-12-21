@@ -362,6 +362,10 @@ p{
   color: var(--gunmetal-gray);
 }
 
+.preview-icon {
+  padding-bottom: 1rem;
+}
+
 .our-mission {
   background-image: url('pics/community.webp');
   background-repeat: no-repeat;   /* gambar tidak diulang */
