@@ -639,16 +639,31 @@ p{
   color: var(--gunmetal-gray);
 }
 
+.combine-pics{
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 3px solid var(--white);
+  background: var(--white);
+
+}
+
+
 .schedule-pics {
   flex: 0 0 320px;
   max-width: 320px;
   width: 100%;
   height: auto;
   min-height: 320px;
-  border-radius: 22px;
   object-fit: cover;
+}
+
+.specific-schedule-pics {
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
-  border: 3px solid rgba(255, 255, 255, 0.95);
+  border: 3px solid var(--white);
+  border-radius: 22px;
 }
 
 .mission-vision-image {
@@ -660,7 +675,7 @@ p{
   border-radius: 22px;
   object-fit: cover;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
-  border: 3px solid rgba(255, 255, 255, 0.95);
+  border: 3px solid var(--white);
 }
 
 /* ================================
